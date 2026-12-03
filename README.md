@@ -35,3 +35,9 @@ After cloning the repository with
 install the required packages:
 
 `pip install -r /content/PINNvsMechanistic-models-for-epidemic-modeling-and-forecasting/requirements.txt`.
+
+Then install the `pinnvsmech` package in editable mode, from the repository root, so that the notebooks can import it:
+
+`pip install -e .`
+
+If you work in a virtual environment, use the Python of that environment, e.g. `python -m pip install -e .`. The installation has to be done once per environment.
